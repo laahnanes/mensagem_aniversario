@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <title>Presente Especial</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+    <!-- Tela inicial -->
+    <div class="container" id="tela_inicial">
+        <div class="cabecalho">
+            <div class="aviso">Para começar responda a seguinte pergunta:</div>
+            <div class="pergunta">Sou a pessoa mais legal e incrível do mundo?</div>
+        </div>
+        <div class="botoes">
+            <button class="sim" onclick="startJogo()">Sim</button>
+            <button class="nao" id="noButton">Não</button>
+        </div>
+    </div>
+
+    <!-- Quebra-cabeça -->
+    <div class="puzzletela" id="puzzletela" style="display: none;">
+        <div class="pergunta">Resolva o quebra cabeça abaixo:</div>
+        <div class="puzzlegrid" id="puzzlegrid"></div>
+        <div class="verificador" id="verificador">
+            <button class="verificar" onclick="verificarPuzzle()">Conferir minha resposta</button>
+        </div>
+    </div>
+
+    <!-- Carta final -->
+    <div class="final" id="final" style="display: none;">
+            <div class="papel">
+                <p>Feliz aniversário, meu amigo(a)!❤️<br>
+                Muitas felicidades neste dia especial!
+                Gosto muito de você!
+                </p>
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

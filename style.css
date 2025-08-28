@@ -1,0 +1,162 @@
+body {
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(to right, #bbdaea, #e4c09b);
+    font-family: 'Quicksand', sans-serif;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.container{
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 15%;
+}
+
+.cabecalho{
+    background-color: #33769d;
+    padding: 30px 50px;
+    border-radius: 20px;
+}
+
+.aviso{
+    font-size: 20px;
+    color: #fff;
+}
+
+.pergunta{
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.botoes{
+    margin-top: 30px;
+    align-items: center;
+    margin-right: 100px;
+}
+
+button{
+    font-size: 18px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.sim{
+    background: #33769d;
+    color: white;
+    margin-right: 70px;
+    
+}
+
+.nao{
+    background: #879fac;
+    color: white;
+    position: absolute;
+}
+
+.puzzletela{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.puzzlegrid{
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    grid-template-rows: repeat(4, 100px);
+    gap: 1px;
+    margin-top: 20px;
+}
+
+.puzzlepiece{
+    width: 100px;
+    height: 100px;
+    background-size: 400px, 400px;
+    cursor: grab;
+    border: 1px solid #fff;
+}
+
+.verificador{
+    margin-top: 20px;
+}
+
+.final {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin-top: 140px;
+}
+
+.papel {
+    position: absolute;
+    bottom: 0;
+    width: 300px;
+    height: 400px;
+    background: #fcf8d5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    font-size: 18px;
+    color: #333;
+}
+
+/* Corações flutuando */
+.heart {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: #e25578;
+  transform: rotate(-45deg);
+  animation: float 6s linear infinite;
+  bottom: 0;
+  opacity: 0.8;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: #e25578;
+  border-radius: 50%;
+}
+
+.heart::before {
+  top: -10px;
+  left: 0;
+}
+
+.heart::after {
+  top: 0;
+  left: 10px;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-800px) scale(1.2);
+        opacity: 0;
+    }
+}
